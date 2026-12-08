@@ -9,3 +9,5 @@ importance: 3
 ---
 
 FINALLY FULL DATA DROP!!!
+
+[Download the raw data](/assets/results_final.csv)
