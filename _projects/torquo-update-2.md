@@ -12,4 +12,4 @@ So there is not a great correlation between Sterimol parameters and NPA, likely 
 
 I mean here is the current regression I guess
 
-![](/assets/img/regression-1.png){: .img-fluid}
+![blue: resonance donors, orange: carbonyl and strong EWG](/assets/img/regression-1.png){: .img-fluid}
