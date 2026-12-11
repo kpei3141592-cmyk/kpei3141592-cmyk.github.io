@@ -14,4 +14,4 @@ pEDA is so cool!!!!!!
 
 It was the $\pi$ electrons!!!
 
-![Nafion](/assets/img/pEDA-regression.png){: .img-fluid}
+![regression](/assets/img/pEDA-regression.png){: .img-fluid}
