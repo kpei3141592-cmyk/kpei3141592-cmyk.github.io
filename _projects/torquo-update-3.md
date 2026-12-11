@@ -15,3 +15,5 @@ pEDA is so cool!!!!!!
 It was the $\pi$ electrons!!!
 
 ![regression](/assets/img/pEDA-regression.png){: .img-fluid}
+
+Now its time to look at the outliers
